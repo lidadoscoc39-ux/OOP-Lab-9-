@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="ConsoleApp1/ConsoleApp1.csproj" />
+  <Project Path="ITrigonometricFigure/ITrigonometricFigure.csproj" Id="30c19558-f6c2-41a9-9fa4-7b2406bc2c6d" />
+  <Project Path="Organization/Organization.csproj" Id="85ce8988-8db1-45fa-86ae-d4165c4546b6" />
+</Solution>

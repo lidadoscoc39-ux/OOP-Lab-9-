@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="ConsoleApp1/ConsoleApp1.csproj" />
+  <Project Path="Organization/Organization.csproj" />
+  <Project Path="TrigonometricFigureBase/TrigonometricFigureBase.csproj" />
+</Solution>
